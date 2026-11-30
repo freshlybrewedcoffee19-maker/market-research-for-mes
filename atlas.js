@@ -880,11 +880,7 @@ const providers = [
 ];
 (function(){
 const countries = {SA:"Saudi Arabia", AE:"United Arab Emirates", OM:"Oman", QA:"Qatar"};
-const sizes = ["Small", "Mid-market", "Enterprise", "Unclear"];
-const industries = [...new Set(providers.flatMap(provider => provider.industries))].sort();
 const byId = id => document.getElementById(id);
-const controls = ["query","country","industry","size","group"].map(byId);
-const [query,country,industry,size,group] = controls;
 const grid = byId("grid");
 const dialog = byId("detail");
 function element(tag, value, className) {
@@ -899,10 +895,6 @@ function link(title, url) {
   node.target = "_blank";
   node.rel = "noopener";
   return node;
-}
-function options(select, all, choices) {
-  select.add(new Option(all, ""));
-  choices.forEach(([key, label]) => select.add(new Option(label, key)));
 }
 function show(provider) {
   const body = byId("detail-body");
@@ -926,50 +918,22 @@ function show(provider) {
   body.replaceChildren(element("p",provider.role,"kicker"), heading, element("p",provider.offer), link("Provider website",provider.site), terms, element("h3","Country evidence"), markets, element("h3","Content and sources"), link(provider.content.title,provider.content.url), extra);
   dialog.showModal();
 }
-function render() {
-  const words = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const matches = providers.filter(provider => {
-    const searchable = [provider.name,provider.offer,provider.message,provider.role,provider.content.title, ...provider.industries,...provider.sizes,...provider.markets.map(market=>countries[market.country]+" "+market.note)].join(" ").toLowerCase();
-    return words.every(word=>searchable.includes(word))
-      && (!country.value || provider.markets.some(market=>market.country===country.value))
-      && (!industry.value || provider.industries.includes(industry.value))
-      && (!size.value || provider.sizes.includes(size.value));
-  });
-  const dimensions = {
-    industry: {keys:industries, labels:{}, matches:(provider,key)=>provider.industries.includes(key), filter:industry.value},
-    country: {keys:Object.keys(countries), labels:countries, matches:(provider,key)=>provider.markets.some(market=>market.country===key), filter:country.value},
-    size: {keys:sizes, labels:{}, matches:(provider,key)=>provider.sizes.includes(key), filter:size.value}
-  };
-  const dimension = dimensions[group.value];
-  grid.replaceChildren();
-  byId("count").textContent = matches.length + " / " + providers.length + " providers";
-  for (const key of dimension.filter ? [dimension.filter] : dimension.keys) {
-    const members = matches.filter(provider=>dimension.matches(provider,key));
-    if (!members.length) continue;
-    const card = element("section", "", "card");
-    card.append(element("h2", (dimension.labels[key] || key) + " · " + members.length));
-    members.forEach(provider=>{
-      const button = element("button", "", "provider");
-      button.type = "button";
-      const badges = element("span",provider.markets.map(market=>market.country).join(" · "));
-      badges.setAttribute("aria-hidden","true");
-      button.append(badges,element("strong",provider.name),element("small",provider.offer+" · "+provider.role));
-      button.addEventListener("click",()=>show(provider));
-      card.append(button);
-    });
-    grid.append(card);
-  }
-  if (!matches.length) grid.append(element("p","No providers match. Try changing the search or filters."));
-}
-options(country,"All countries",Object.entries(countries));
-options(industry,"All industries",industries.map(value=>[value,value]));
-options(size,"All sizes",sizes.map(value=>[value,value]));
-controls.forEach(control=>control.addEventListener("input",render));
 document.querySelectorAll("[data-view]").forEach(button=>button.addEventListener("click",()=>{
   document.querySelectorAll("[data-view]").forEach(tab=>tab.setAttribute("aria-pressed",String(tab===button)));
   byId("map").hidden = button.dataset.view !== "map";
   byId("method").hidden = button.dataset.view !== "method";
 }));
 byId("total").textContent = providers.length + " providers";
-render();
+byId("count").textContent = providers.length + " providers";
+const list = element("ul", "", "provider-list");
+for (const provider of providers) {
+  const item = element("li");
+  const row = element("button", "", "provider");
+  row.type = "button";
+  row.append(element("span", provider.markets.map(market => market.country).join(" · ")), element("strong", provider.name), element("small", provider.offer + " · " + provider.role));
+  row.addEventListener("click", () => show(provider));
+  item.append(row);
+  list.append(item);
+}
+grid.append(list);
 })();
