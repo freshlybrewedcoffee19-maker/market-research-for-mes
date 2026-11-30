@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gulf MES Provider Atlas</title><meta name="description" content="A sourced map of manufacturing execution system providers across Saudi Arabia, the UAE, Oman and Qatar.">
+<link rel="stylesheet" href="style.css">
+<main>
+<header><a href="./">FIELDNOTES <span>/ MES ATLAS</span></a><span>GULF RESEARCH · 30 NOV 2026</span></header>
+<section class="intro"><div><p class="kicker">MANUFACTURING EXECUTION SYSTEMS</p><h1>Who helps Gulf factories<br>run production?</h1><p>Explore providers, the industries they serve, the size of factories they target, and how they sell their services.</p></div><aside><strong id="total"></strong><p>Providers found in public sources across Saudi Arabia, the UAE, Oman and Qatar.</p></aside></section>
+<nav aria-label="Research views"><button type="button" data-view="map" aria-pressed="true">Provider map</button><button type="button" data-view="method" aria-pressed="false">Method &amp; findings</button><a href="providers.json" download>Download evidence</a></nav>
+<section id="map" aria-label="Provider map">
+<div class="toolbar"><label>Search<input id="query" type="search" placeholder="Provider, product or message"></label><label>Country<select id="country"></select></label><label>Industry<select id="industry"></select></label><label>Business size<select id="size"></select></label><label>Group by<select id="group"><option value="industry">Industry</option><option value="country">Country</option><option value="size">Business size</option></select></label></div>
+<div class="summary"><span>Open a provider to see its website, messaging and sources.</span><strong id="count" aria-live="polite"></strong></div><div id="grid"></div>
+</section>
+<section id="method" hidden>
+<h2>What the public evidence shows</h2><ul>
+<li>Saudi Arabia has locally positioned software for smaller factories, including ProdOptix and MESwiro, alongside industrial integration and enterprise platforms.</li>
+<li>UAE offers include configurable products and custom development. Clarien is an authorized Sepasoft channel for both the UAE and Saudi Arabia.</li>
+<li>Oman has a named steel deployment at Sohar Steel and a local service offering from IIT Oman. Sohar Aluminium also confirms an MES project, with the supplier identity unresolved in this scan.</li>
+<li>Qatar has named steel, fertilizer and gas-to-liquids examples, alongside Tulip’s Factory One partnership targeting smaller manufacturers.</li>
+</ul>
+<h2>How to read the map</h2>
+<p>We searched public sources in English and Arabic using country names, city and plant names, MES and manufacturing operations keywords, product names and partner directories. The results are a lower bound. Smaller suppliers, private projects, and unlisted reseller agreements may be missing.</p>
+<p>Deployment means a named implementation reported in a public source. Partner means a documented distributor or program. Offer means country-specific marketing. Office means local corporate presence plus a public MES product or practice. Historical evidence describes a past project whose current status needs checking.</p>
+<p>Small means a workshop or smaller factory, mid-market means a more complex plant or growing group, and enterprise means a large plant or multi-site group. “Stated” reflects provider or partner targeting, “Customer example” reflects the named deployment, and “Inferred” reflects the visible fit of the product and sales message. These are buyer profiles. No employee or revenue thresholds were assumed.</p>
+<p>Industry tags come from relevant offers and customer examples. General manufacturing means the source describes broad use or gives limited sector detail. Platform makers and their local distributors or integrators are listed separately. A provider can appear under several headings and is counted once in results.</p>
+<p>Blogs, case studies, FAQs and service pages are labeled by content type. Messaging is paraphrased. Country evidence can be older than the 30 November 2026 review date. Sales claims and live availability have not been independently verified.</p>
+<p><a href="https://www.sohar-aluminium.com/node/1189" target="_blank" rel="noopener">Sohar Aluminium MES project</a></p>
+</section>
+<footer>Public-source market scan · 30 November 2026</footer>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button aria-label="Close provider details">Close</button></form><div id="detail-body"></div></dialog>
+<script src="atlas.js"></script></html>
