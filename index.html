@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gulf MES Provider Atlas</title><meta name="description" content="A sourced map of manufacturing execution system providers across Saudi Arabia, the UAE, Oman and Qatar.">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <main>
 <header><a href="./">FIELDNOTES <span>/ MES ATLAS</span></a><span>GULF RESEARCH · 30 NOV 2026</span></header>
 <section class="intro"><div><p class="kicker">MANUFACTURING EXECUTION SYSTEMS</p><h1>Who helps Gulf factories<br>run production?</h1><p>Explore providers, the industries they serve, the size of factories they target, and how they sell their services.</p></div><aside><strong id="total"></strong><p>Providers found in public sources across Saudi Arabia, the UAE, Oman and Qatar.</p></aside></section>
-<nav aria-label="Research views"><button type="button" data-view="map" aria-pressed="true">Provider list</button><button type="button" data-view="method" aria-pressed="false">Method &amp; findings</button><a href="providers.json" download>Download evidence</a></nav>
+<nav aria-label="Research views"><button type="button" data-view="map" aria-pressed="true">Provider list</button><button type="button" data-view="countries" aria-pressed="false">Country</button><button type="button" data-view="messaging" aria-pressed="false">Messaging</button><button type="button" data-view="method" aria-pressed="false">Method &amp; findings</button><a href="providers.json" download>Download evidence</a></nav>
 <section id="map" aria-label="Provider list">
 <div class="summary"><span>Open a provider to see its website, messaging and sources.</span><strong id="count" aria-live="polite"></strong></div><div id="grid"></div>
 </section>
@@ -24,8 +24,25 @@
 <p>Blogs, case studies, FAQs and service pages are labeled by content type. Messaging is paraphrased. Country evidence can be older than the 30 November 2026 review date. Sales claims and live availability have not been independently verified.</p>
 <p><a href="https://www.sohar-aluminium.com/node/1189" target="_blank" rel="noopener">Sohar Aluminium MES project</a></p>
 </section>
+<section id="countries" data-panel hidden>
+<h2>Where providers operate</h2>
+<p>Select a country to see all providers with evidence there. Select a country combination to see only providers with that exact footprint.</p>
+<div class="country-layout"><div class="venn" aria-label="Overlapping country sets">
+<button type="button" class="set sa" data-country="SA" aria-pressed="false"></button>
+<button type="button" class="set ae" data-country="AE" aria-pressed="false"></button>
+<button type="button" class="set om" data-country="OM" aria-pressed="false"></button>
+<button type="button" class="set qa" data-country="QA" aria-pressed="false"></button>
+</div><div><h3>Exact country combinations</h3><div id="combinations"></div></div></div>
+<h3 id="country-results-title" aria-live="polite"></h3><div id="country-results"></div>
+</section>
+<section id="messaging" data-panel hidden>
+<h2>How providers sell MES</h2>
+<p>Choose a theme to read the provider’s message and its source. Blogs and press releases appear first. Other public material is labeled where an editorial source was unavailable.</p>
+<div id="themes"></div><div id="message-results"></div>
+</section>
 <footer>Public-source market scan · 30 November 2026</footer>
 </main>
 <dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button aria-label="Close provider details">Close</button></form><div id="detail-body"></div></dialog>
-<script src="atlas.js?v=2"></script></html>
+<script src="atlas.js?v=2"></script><script src="views.js?v=1"></script></html>
+
 
