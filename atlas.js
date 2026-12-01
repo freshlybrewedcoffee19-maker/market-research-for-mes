@@ -1018,4 +1018,63 @@ const providers = [
     "revenueBand": "Large parent group"
   }
 ];
+(function(){
+const countries = {SA:"Saudi Arabia", AE:"United Arab Emirates", OM:"Oman", QA:"Qatar"};
+const byId = id => document.getElementById(id);
+const grid = byId("grid");
+const dialog = byId("detail");
+function element(tag, value, className) {
+  const node = document.createElement(tag);
+  if (value) node.textContent = value;
+  if (className) node.className = className;
+  return node;
+}
+function link(title, url) {
+  const node = element("a", title);
+  node.href = url;
+  node.target = "_blank";
+  node.rel = "noopener";
+  return node;
+}
+function show(provider) {
+  const body = byId("detail-body");
+  const heading = element("h2", provider.name);
+  heading.id = "detail-title";
+  const terms = element("dl");
+  const facts = [
+    ["Industry", provider.industries.join(" · ")],
+    ["Business size", provider.sizes.join(" · ") + " (" + provider.basis.toLowerCase() + ")"],
+    ["Sales messaging", provider.message]
+  ];
+  facts.forEach(([label, value]) => terms.append(element("dt", label), element("dd", value)));
+  const markets = element("ul");
+  provider.markets.forEach(({country,status,note}) => markets.append(element("li", countries[country] + " · " + status + " — " + note)));
+  const extra = element("ul");
+  provider.extra.forEach(url => {
+    const item = element("li");
+    item.append(link(new URL(url).hostname.replace(/^www\./, ""), url));
+    extra.append(item);
+  });
+  body.replaceChildren(element("p",provider.role,"kicker"), heading, element("p",provider.offer), link("Provider website",provider.site), terms, element("h3","Country evidence"), markets, element("h3","Content and sources"), link(provider.content.title,provider.content.url), extra);
+  dialog.showModal();
+}
+document.querySelectorAll("[data-view]").forEach(button=>button.addEventListener("click",()=>{
+  document.querySelectorAll("[data-view]").forEach(tab=>tab.setAttribute("aria-pressed",String(tab===button)));
+  byId("map").hidden = button.dataset.view !== "map";
+  byId("method").hidden = button.dataset.view !== "method";
+}));
+byId("total").textContent = providers.length + " providers";
+byId("count").textContent = providers.length + " providers";
+const list = element("ul", "", "provider-list");
+for (const provider of providers) {
+  const item = element("li");
+  const row = element("button", "", "provider");
+  row.type = "button";
+  row.append(element("span", provider.markets.map(market => market.country).join(" · ")), element("strong", provider.name), element("small", provider.offer + " · " + provider.role));
+  row.addEventListener("click", () => show(provider));
+  item.append(row);
+  list.append(item);
+}
+grid.append(list);
+})();
 
