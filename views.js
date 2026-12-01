@@ -114,14 +114,6 @@ Object.entries(themes).forEach(([name,members])=>{
 });
 themeControls.querySelector("button").click();
 
-sections.method=byId("method");
-const views=[...document.querySelectorAll("[data-view]")];
-views.forEach(control=>control.addEventListener("click",()=>{
-  choose(control.parentElement,control);
-  for (const [name,section] of Object.entries(sections)) section.hidden=name!==control.dataset.view;
-}));
-})();
-
 const revenue = byId("revenue");
 sections.revenue = revenue;
 const bandBox = byId("revenue-bands");
@@ -160,3 +152,10 @@ bands.forEach(band => {
   bandBox.append(control);
 });
 showRevenue("Large parent group", bandBox.querySelector("button"));
+sections.method=byId("method");
+const views=[...document.querySelectorAll("[data-view]")];
+views.forEach(control=>control.addEventListener("click",()=>{
+  choose(control.parentElement,control);
+  for (const [name,section] of Object.entries(sections)) section.hidden=name!==control.dataset.view;
+}));
+})();
