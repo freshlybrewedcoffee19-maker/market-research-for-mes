@@ -31,7 +31,12 @@
     },
     "extra": [
       "https://www.aspentech.com/-/media/aspentech/home/resources/case-study/pdfs/fy22/q1/at-07218_cs_oryx-ip21_090925.pdf"
-    ]
+    ],
+    "revenueEntity": "AspenTech / Emerson group",
+    "revenueDisclosure": "Separate post-acquisition revenue basis not comparable; AspenTech is within Emerson",
+    "revenueEvidence": "Group-level context only",
+    "revenueSource": "https://ir.emerson.com/news-events/press-releases/detail/617/emerson-reports-fourth-quarter-and-full-year-2025-results-provides-initial-2026-outlook",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "Avanceon",
@@ -71,7 +76,12 @@
     },
     "extra": [
       "https://avanceon.qa/global-locations/"
-    ]
+    ],
+    "revenueEntity": "Avanceon Limited group",
+    "revenueDisclosure": "PKR 15.9bn FY2025 consolidated revenue",
+    "revenueEvidence": "Group revenue disclosed",
+    "revenueSource": "https://dps.psx.com.pk/download/document/277710.pdf#page=34",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "AVEVA",
@@ -109,7 +119,12 @@
     },
     "extra": [
       "https://controware.com/solutions/aveva-mes.html"
-    ]
+    ],
+    "revenueEntity": "Schneider Electric group",
+    "revenueDisclosure": "USD 40.3bn FY2025 group revenue; AVEVA standalone revenue not separately disclosed",
+    "revenueEvidence": "Parent group disclosed",
+    "revenueSource": "https://www.se.com/ww/en/assets/564/document/528237/release-fy-results-2025.pdf#page=1",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "Clarien Solutions",
@@ -141,7 +156,12 @@
       "title": "Vendor partner profile",
       "url": "https://www.sepasoft.com/distributor/"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Control Shift",
@@ -169,7 +189,12 @@
       "title": "Manufacturing service guide",
       "url": "https://controlshift.ae/manufacturing-software-development-dubai"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Controware",
@@ -204,7 +229,12 @@
       "title": "Implementation guide",
       "url": "https://controware.com/solutions/aveva-mes.html"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "DAMAJ",
@@ -230,7 +260,12 @@
       "title": "Solutions and capabilities",
       "url": "https://damaj.sa/en/solutions/"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Datacube",
@@ -256,7 +291,12 @@
       "title": "Plant automation service guide",
       "url": "https://datacube.ae/solution/artificial-intelligence/"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "FAST O&M",
@@ -287,7 +327,12 @@
       "title": "Service guide and FAQ",
       "url": "https://fast-arabia.com/services/industrial-automation"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Honeywell",
@@ -313,7 +358,12 @@
       "title": "Fertilizer industry proceedings with QAFCO case",
       "url": "https://www.arabfertilizer.org/uploads/events/3/files/120717144118_proceeding.pdf"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Honeywell International group",
+    "revenueDisclosure": "USD 37.4bn FY2025 group revenue; MES product revenue not separately disclosed",
+    "revenueEvidence": "Parent group disclosed",
+    "revenueSource": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "IIoT Solutions",
@@ -343,7 +393,12 @@
       "title": "Product and buyer FAQ",
       "url": "https://www.iiotsolutions.sa/mes.html"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "IIT Oman",
@@ -369,7 +424,12 @@
       "title": "Manufacturing solutions",
       "url": "https://iitoman.com/industries/manufacturing/"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "ITGLOBAL.COM / SimpleOne",
@@ -396,7 +456,12 @@
       "title": "Product guide",
       "url": "https://ae.itglobal.com/solutions/simple-manufacturing-execution-system/"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Proficy / Velotic",
@@ -423,7 +488,12 @@
       "title": "Qatar Steel case study",
       "url": "https://www.velotic.com/resources/case-study/qatar-steel-implements-proficy-smart-factory-mes-gain-real-time-visibility-their"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "GE Vernova software business",
+    "revenueDisclosure": "USD 36.4bn FY2025 GE Vernova group revenue; software unit revenue not disclosed",
+    "revenueEvidence": "Parent group disclosed",
+    "revenueSource": "https://www.gevernova.com/investors",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "Qais / Smart Qore",
@@ -451,7 +521,12 @@
     },
     "extra": [
       "https://qa.linkedin.com/company/qais"
-    ]
+    ],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Quantum International Saudi",
@@ -479,7 +554,12 @@
     },
     "extra": [
       "https://www.quantum-saudi.com/our-product/qguar-mes-pro-production-management-system/"
-    ]
+    ],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Qubris",
@@ -506,7 +586,12 @@
       "title": "Qatar Steel case study",
       "url": "https://www.gevernova.com/software/customer-stories/qatar-steel-implements-proficy-smart-factory-mes-gain-real-time-visibility-their"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Rockwell Automation",
@@ -543,7 +628,12 @@
     },
     "extra": [
       "https://literature.rockwellautomation.com/idc/groups/literature/documents/ct/qms-ct003_-en-e.pdf"
-    ]
+    ],
+    "revenueEntity": "Rockwell Automation group",
+    "revenueDisclosure": "USD 8.3bn FY2025 group revenue; Plex product revenue not separately disclosed",
+    "revenueEvidence": "Parent group disclosed",
+    "revenueSource": "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/company/about-us/ir/2025/ROK-AR-2025-Final.pdf#page=30",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "SAP",
@@ -590,7 +680,12 @@
     },
     "extra": [
       "https://www.sap.com/about/company/office-locations.html"
-    ]
+    ],
+    "revenueEntity": "SAP SE group",
+    "revenueDisclosure": "EUR 36.8bn FY2025 group revenue; MES product revenue not separately disclosed",
+    "revenueEvidence": "Parent group disclosed",
+    "revenueSource": "https://www.sap.com/integrated-reports/2025/en/datahub/financial-data.html",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "Sepasoft",
@@ -622,7 +717,12 @@
       "title": "Distributor directory",
       "url": "https://www.sepasoft.com/distributor/"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Siemens Digital Industries Software",
@@ -661,7 +761,12 @@
     "extra": [
       "https://www.siemens.com/en-us/company/software-office-locations/",
       "https://press.siemens.com/middleeast/en/pressrelease/siemens-opens-new-office-saudi-arabia-accelerating-digital-transformation-kingdom-1"
-    ]
+    ],
+    "revenueEntity": "Siemens AG group",
+    "revenueDisclosure": "EUR 78.9bn FY2025 group revenue; software unit revenue not separately disclosed",
+    "revenueEvidence": "Parent group disclosed",
+    "revenueSource": "https://assets.ctfassets.net/17si5cpawjzf/3XulIKlbpUZ6RplTRZbdKQ/2228242f3c9337073601ddd9e860d36a/Siemens_Report_FY2025__1_.pdf#page=43",
+    "revenueBand": "Large parent group"
   },
   {
     "name": "Softwiro",
@@ -691,7 +796,12 @@
       "title": "Product guide and FAQ",
       "url": "https://softwiro.com/systems/meswiro.html"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "SSM Infotech",
@@ -717,7 +827,12 @@
       "title": "Sohar Steel case study",
       "url": "https://www.ssminfotech.biz/post/mes-implementation-for-steel-manufacturing-plant-sohar-steel-oman"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Techanic Infotech",
@@ -743,7 +858,12 @@
       "title": "UAE MES development blog",
       "url": "https://www.techanicinfotech.ae/blog/custom-manufacturing-execution-system-software-development-in-uae"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Trutech",
@@ -772,7 +892,12 @@
       "title": "Engineering services",
       "url": "https://www.trutech.ae/products_services/services/engineeringServices/advanced-automation-services"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Tulip Interfaces",
@@ -801,7 +926,12 @@
     },
     "extra": [
       "https://www.factoryone.qa/en/about/what-is-factory-one"
-    ]
+    ],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "XSAT FZE",
@@ -830,7 +960,12 @@
       "title": "MES capabilities brochure",
       "url": "https://xsat.global/wp-content/uploads/2021/09/XSAT_Brochure-of-capabilities-MES_00.pdf"
     },
-    "extra": []
+    "extra": [],
+    "revenueEntity": "Provider company or local entity",
+    "revenueDisclosure": "No reliable public annual revenue found in this scan",
+    "revenueEvidence": "Unknown",
+    "revenueSource": "",
+    "revenueBand": "Revenue undisclosed"
   },
   {
     "name": "Yokogawa",
@@ -875,6 +1010,11 @@
     },
     "extra": [
       "https://www.yokogawa.com/mea/offices/"
-    ]
+    ],
+    "revenueEntity": "Yokogawa Electric group",
+    "revenueDisclosure": "JPY 604.8bn FY2025 revenue",
+    "revenueEvidence": "Group revenue disclosed",
+    "revenueSource": "https://cdn-nc.yokogawa.com/19/20727/tabs/ir_2026yreports-06.pdf#page=6",
+    "revenueBand": "Large parent group"
   }
 ]

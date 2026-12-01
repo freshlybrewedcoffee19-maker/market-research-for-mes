@@ -122,3 +122,41 @@ views.forEach(control=>control.addEventListener("click",()=>{
 }));
 })();
 
+const revenue = byId("revenue");
+sections.revenue = revenue;
+const bandBox = byId("revenue-bands");
+const revenueResults = byId("revenue-results");
+const bands = ["Large parent group", "Revenue undisclosed"];
+function showRevenue(band, control) {
+  choose(bandBox, control);
+  const members = providers.filter(provider => provider.revenueBand === band);
+  const list = document.createElement("ul");
+  list.className = "message-list";
+  members.forEach(provider => {
+    const item = document.createElement("li");
+    const heading = document.createElement("strong");
+    heading.textContent = provider.name;
+    const entity = document.createElement("p");
+    entity.textContent = provider.revenueEntity + " · " + provider.revenueDisclosure;
+    const basis = document.createElement("small");
+    basis.textContent = provider.revenueEvidence + " · " + provider.role;
+    item.append(heading, entity, basis);
+    if (provider.revenueSource) {
+      const source = document.createElement("a");
+      source.href = provider.revenueSource;
+      source.target = "_blank";
+      source.rel = "noopener";
+      source.textContent = "Annual report or company source";
+      item.append(source);
+    }
+    list.append(item);
+  });
+  const title = document.createElement("h3");
+  title.textContent = band + " · " + members.length;
+  revenueResults.replaceChildren(title, list);
+}
+bands.forEach(band => {
+  const control = button(band, () => showRevenue(band, control));
+  bandBox.append(control);
+});
+showRevenue("Large parent group", bandBox.querySelector("button"));
